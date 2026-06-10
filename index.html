@@ -1066,15 +1066,32 @@ a{
 .socials{
   display:flex;
   gap:14px;
+  margin-top:16px;
 }
 
-.socials span{
-  width:42px;
-  height:42px;
-  border:1px solid rgba(255,255,255,.22);
+.socials a{
+  width:44px;
+  height:44px;
   border-radius:50%;
-  display:grid;
-  place-items:center;
+  border:1px solid rgba(255,255,255,.18);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:rgba(255,255,255,.03);
+  transition:.35s ease;
+}
+
+.socials a:hover{
+  transform:translateY(-4px);
+  border-color:var(--lime);
+  background:rgba(183,210,59,.12);
+}
+
+.socials img{
+  width:18px;
+  height:18px;
+  object-fit:contain;
+  filter:brightness(0) invert(1);
 }
 
 .copy{
@@ -2331,10 +2348,18 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
       <a>Contact Us</a>
       <a>Get A Demo</a>
       <div class="socials">
-        <span>f</span>
-        <span>in</span>
-        <span>ig</span>
-      </div>
+  <a href="https://www.facebook.com/easehireorg" target="_blank">
+    <img src="https://cdn.simpleicons.org/facebook/ffffff" alt="Facebook">
+  </a>
+
+  <a href="https://www.linkedin.com/company/easehireorg/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" alt="LinkedIn">
+</a>
+
+  <a href="https://www.instagram.com/easehireorg/" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/ffffff" alt="Instagram">
+  </a>
+</div>
     </div>
   </div>
 
