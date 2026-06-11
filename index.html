@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
@@ -536,6 +536,207 @@ a{
   }
 }
 
+/* HIRE STEPS */
+.hire-steps{
+  position:relative;
+  overflow:hidden;
+  background:#fff;
+  padding:70px 5.5vw 78px;
+}
+
+.hire-steps-head{
+  text-align:center;
+  max-width:1240px;
+  margin:0 auto 54px;
+}
+
+.hire-steps-head span{
+  display:block;
+  color:var(--lime);
+  font-size:15px;
+  font-weight:900;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  margin-bottom:16px;
+}
+
+.hire-steps-head h2{
+  color:#061922;
+  font-size:clamp(40px,4.5vw,68px);
+  line-height:1.05;
+  letter-spacing:-.06em;
+  font-weight:900;
+  white-space:nowrap;
+}
+
+.hire-steps-head h2 strong{
+  color:var(--lime);
+  font-weight:900;
+}
+
+.hire-step-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:46px;
+  max-width:1480px;
+  margin:0 auto;
+}
+
+.hire-step-item{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.hire-step-card{
+  position:relative;
+  width:100%;
+  min-height:420px;
+  display:grid;
+  place-items:center;
+  padding:54px 38px 34px;
+  border-radius:24px;
+  background:#fff;
+  box-shadow:0 26px 80px rgba(35,72,91,.10);
+}
+
+.hire-step-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:24px;
+  pointer-events:none;
+  box-shadow:0 0 42px rgba(183,210,59,.22);
+}
+
+.hire-step-card::after{
+  content:"";
+  position:absolute;
+  left:50%;
+  bottom:-36px;
+  width:86px;
+  height:86px;
+  background:#fff;
+  transform:translateX(-50%) rotate(45deg);
+  border-radius:0 0 14px 0;
+  box-shadow:24px 24px 54px rgba(35,72,91,.08);
+}
+
+.hire-step-card.blue::before{
+  box-shadow:0 0 46px rgba(33,126,235,.17);
+}
+
+.hire-step-card.purple::before{
+  box-shadow:0 0 46px rgba(134,91,219,.17);
+}
+
+.hire-step-icon{
+  position:absolute;
+  left:0;
+  top:-8px;
+  width:92px;
+  height:92px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:var(--lime);
+  background:#fff;
+  box-shadow:0 16px 34px rgba(35,72,91,.09);
+  transform:translateX(-6%);
+}
+
+.hire-step-card.blue .hire-step-icon{
+  color:#2478df;
+}
+
+.hire-step-card.purple .hire-step-icon{
+  color:#805cd5;
+}
+
+.hire-step-icon svg{
+  width:42px;
+  height:42px;
+  stroke:currentColor;
+  stroke-width:2.4;
+  fill:none;
+}
+
+.hire-step-visual{
+  position:relative;
+  z-index:2;
+  display:grid;
+  place-items:center;
+  min-height:300px;
+}
+
+.hire-step-visual img{
+  display:block;
+  width:100%;
+  max-width:330px;
+  max-height:330px;
+  object-fit:contain;
+  border-radius:16px;
+  box-shadow:0 18px 44px rgba(35,72,91,.12);
+}
+
+.hire-step-copy{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  max-width:360px;
+  margin:54px auto 0;
+}
+
+.hire-step-copy h3{
+  color:#061922;
+  font-size:30px;
+  line-height:1.15;
+  letter-spacing:-.04em;
+  font-weight:900;
+}
+
+.hire-step-copy p{
+  margin-top:16px;
+  color:#65748f;
+  font-size:22px;
+  line-height:1.35;
+  font-weight:800;
+}
+
+@media(max-width:1100px){
+  .hire-step-grid{
+    grid-template-columns:1fr;
+    max-width:620px;
+  }
+
+  .hire-step-card{
+    min-height:auto;
+  }
+
+  .hire-steps-head h2{
+    white-space:normal;
+  }
+}
+
+@media(max-width:620px){
+  .hire-steps{
+    padding:78px 6vw 84px;
+  }
+
+  .hire-step-card{
+    padding:54px 24px 38px;
+  }
+
+  .hire-step-copy h3{
+    font-size:26px;
+  }
+
+  .hire-step-copy p{
+    font-size:19px;
+  }
+}
+
 /* WHY */
 .why-manatal{
   position:relative;
@@ -952,6 +1153,441 @@ a{
 /* Movodream-like scroll reveal */
 .reveal-up{
   will-change:transform,opacity;
+}
+
+/* FEATURES */
+.features-showcase{
+  position:relative;
+  overflow:hidden;
+  padding:110px 6vw 130px;
+  background:
+    radial-gradient(circle at 50% 42%,rgba(183,210,59,.22),transparent 28%),
+    radial-gradient(circle at 20% 58%,rgba(0,212,155,.14),transparent 24%),
+    radial-gradient(circle at 82% 28%,rgba(130,72,255,.18),transparent 22%),
+    linear-gradient(180deg,#03111a 0%,#061922 52%,#03111a 100%);
+  color:#fff;
+}
+
+.features-showcase::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(circle,rgba(183,210,59,.7) 0 1px,transparent 1.5px) 0 0/58px 58px,
+    radial-gradient(circle,rgba(0,219,255,.45) 0 1px,transparent 1.5px) 26px 31px/78px 78px;
+  opacity:.18;
+  pointer-events:none;
+}
+
+.features-head{
+  position:relative;
+  z-index:2;
+  text-align:center;
+  max-width:900px;
+  margin:0 auto 58px;
+}
+
+.features-head span{
+  display:block;
+  color:var(--lime);
+  font-size:15px;
+  font-weight:900;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  margin-bottom:18px;
+}
+
+.features-head h2{
+  color:#fff;
+  font-size:clamp(46px,5.3vw,78px);
+  line-height:.98;
+  letter-spacing:-.06em;
+  font-weight:900;
+}
+
+.features-head h2 strong{
+  color:var(--lime);
+  font-weight:900;
+}
+
+.features-head p{
+  margin:24px auto 0;
+  max-width:700px;
+  color:#dce8ea;
+  font-size:20px;
+  line-height:1.55;
+  font-weight:700;
+}
+
+.features-map{
+  position:relative;
+  z-index:2;
+  display:grid;
+  grid-template-columns:280px minmax(420px,1fr) 300px;
+  gap:48px;
+  align-items:center;
+  max-width:1420px;
+  margin:0 auto;
+}
+
+.feature-side{
+  display:grid;
+  gap:44px;
+}
+
+.feature-card{
+  position:relative;
+  min-height:122px;
+  display:grid;
+  grid-template-columns:62px 1fr;
+  gap:18px;
+  align-items:center;
+  padding:22px 22px 22px 20px;
+  border:1px solid rgba(183,210,59,.44);
+  border-radius:18px;
+  background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.03));
+  box-shadow:0 18px 58px rgba(0,0,0,.22), inset 0 0 22px rgba(183,210,59,.05);
+}
+
+.feature-card::after{
+  content:"";
+  position:absolute;
+  top:50%;
+  width:46px;
+  height:2px;
+  background:linear-gradient(90deg,rgba(183,210,59,0),var(--lime));
+  opacity:.9;
+}
+
+.feature-side.left .feature-card::after{
+  right:-47px;
+}
+
+.feature-side.right .feature-card::after{
+  left:-47px;
+  background:linear-gradient(90deg,var(--lime),rgba(183,210,59,0));
+}
+
+.feature-icon{
+  width:58px;
+  height:58px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:#fff;
+  font-size:27px;
+  font-weight:900;
+  background:linear-gradient(135deg,#23c75b,#89df22);
+  box-shadow:0 0 28px rgba(80,220,73,.55);
+}
+
+.feature-card.blue .feature-icon{
+  background:linear-gradient(135deg,#1a68ff,#24d7ff);
+  box-shadow:0 0 28px rgba(34,147,255,.55);
+}
+
+.feature-card.purple .feature-icon{
+  background:linear-gradient(135deg,#7c2cff,#d546ff);
+  box-shadow:0 0 28px rgba(161,74,255,.55);
+}
+
+.feature-card.orange .feature-icon{
+  background:linear-gradient(135deg,#ff8a00,#ffd23b);
+  box-shadow:0 0 28px rgba(255,166,31,.55);
+}
+
+.feature-card.pink .feature-icon{
+  background:linear-gradient(135deg,#d52b9b,#ff68c8);
+  box-shadow:0 0 28px rgba(231,67,171,.55);
+}
+
+.feature-card.teal .feature-icon{
+  background:linear-gradient(135deg,#10b7a1,#29e2c5);
+  box-shadow:0 0 28px rgba(26,213,190,.55);
+}
+
+.feature-card h3{
+  color:#fff;
+  font-size:20px;
+  line-height:1.22;
+  font-weight:900;
+  letter-spacing:-.02em;
+}
+
+.feature-card p{
+  margin-top:9px;
+  color:#d5e2e4;
+  font-size:15px;
+  line-height:1.45;
+  font-weight:600;
+}
+
+.feature-center{
+  position:relative;
+  min-height:620px;
+  display:grid;
+  place-items:center;
+}
+
+.feature-dashboard{
+  width:min(100%,720px);
+  border:1px solid rgba(183,210,59,.45);
+  border-radius:24px;
+  overflow:hidden;
+  background:linear-gradient(180deg,rgba(8,25,36,.96),rgba(5,18,27,.96));
+  box-shadow:0 38px 120px rgba(0,0,0,.42),0 0 48px rgba(183,210,59,.16);
+}
+
+.dash-top{
+  height:64px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:22px;
+  padding:0 24px;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.dash-brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#fff;
+  font-size:18px;
+  font-weight:900;
+}
+
+.dash-brand span{
+  width:24px;
+  height:24px;
+  border-radius:7px;
+  display:grid;
+  place-items:center;
+  color:#061922;
+  background:var(--lime);
+}
+
+.dash-search{
+  flex:1;
+  max-width:310px;
+  height:34px;
+  display:flex;
+  align-items:center;
+  padding:0 14px;
+  border-radius:10px;
+  border:1px solid rgba(255,255,255,.1);
+  color:#8ba2ab;
+  font-size:13px;
+  background:rgba(0,0,0,.2);
+}
+
+.dash-user{
+  color:#dce8ea;
+  font-size:13px;
+  font-weight:800;
+}
+
+.dash-body{
+  display:grid;
+  grid-template-columns:150px 1fr;
+  min-height:520px;
+}
+
+.dash-sidebar{
+  padding:24px 14px;
+  border-right:1px solid rgba(255,255,255,.08);
+  display:grid;
+  align-content:start;
+  gap:12px;
+}
+
+.dash-sidebar span{
+  padding:10px 12px;
+  border-radius:9px;
+  color:#dce8ea;
+  font-size:14px;
+  font-weight:800;
+}
+
+.dash-sidebar span:first-child{
+  color:var(--lime);
+  background:rgba(183,210,59,.15);
+}
+
+.dash-main{
+  padding:24px;
+}
+
+.dash-main h4{
+  color:#fff;
+  font-size:16px;
+  font-weight:900;
+  margin-bottom:16px;
+}
+
+.dash-stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  margin-bottom:14px;
+}
+
+.dash-stat{
+  min-height:74px;
+  padding:14px;
+  border-radius:13px;
+  background:rgba(255,255,255,.055);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.dash-stat strong{
+  display:block;
+  color:var(--lime);
+  font-size:25px;
+  line-height:1;
+  font-weight:900;
+}
+
+.dash-stat:nth-child(1) strong{color:#2a8cff}
+.dash-stat:nth-child(2) strong{color:#b751ff}
+.dash-stat:nth-child(3) strong{color:#ffc531}
+.dash-stat:nth-child(4) strong{color:#3ee074}
+
+.dash-stat span{
+  display:block;
+  margin-top:5px;
+  color:#dce8ea;
+  font-size:12px;
+  font-weight:800;
+}
+
+.dash-pipeline{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:8px;
+}
+
+.dash-col{
+  min-height:182px;
+  border-radius:12px;
+  padding:10px;
+  background:rgba(255,255,255,.052);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+.dash-col b{
+  display:block;
+  color:var(--lime);
+  font-size:11px;
+  margin-bottom:10px;
+}
+
+.candidate{
+  display:block;
+  padding:8px;
+  margin-bottom:8px;
+  border-radius:9px;
+  color:#dce8ea;
+  font-size:11px;
+  font-weight:800;
+  background:rgba(255,255,255,.06);
+}
+
+.dash-chart{
+  margin-top:14px;
+  min-height:108px;
+  border-radius:14px;
+  border:1px solid rgba(255,255,255,.08);
+  background:
+    radial-gradient(circle at 78% 50%,transparent 0 27px,#2276ff 28px 44px,#ffc531 45px 57px,#1fcfb4 58px 72px,transparent 73px),
+    linear-gradient(135deg,transparent 45%,rgba(183,210,59,.36) 46% 47%,transparent 48%),
+    linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.025));
+}
+
+.feature-bottom{
+  grid-column:2;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(230px,1fr));
+  gap:44px;
+  margin-top:-18px;
+  max-width:660px;
+  justify-self:center;
+}
+
+.feature-bottom .feature-card::after{
+  top:-44px;
+  left:50%;
+  width:2px;
+  height:44px;
+  transform:translateX(-50%);
+  background:linear-gradient(180deg,rgba(183,210,59,0),var(--lime));
+}
+
+@media(max-width:1180px){
+  .features-map{
+    grid-template-columns:1fr;
+    gap:26px;
+  }
+
+  .feature-side{
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+  }
+
+  .feature-side.left .feature-card::after,
+  .feature-side.right .feature-card::after,
+  .feature-bottom .feature-card::after{
+    display:none;
+  }
+
+  .feature-center{
+    min-height:auto;
+  }
+
+  .feature-bottom{
+    grid-column:auto;
+    margin-top:0;
+  }
+}
+
+@media(max-width:760px){
+  .features-showcase{
+    padding:80px 5vw 90px;
+  }
+
+  .feature-side,
+  .feature-bottom{
+    grid-template-columns:1fr;
+  }
+
+  .feature-card{
+    min-height:auto;
+  }
+
+  .dash-top{
+    align-items:flex-start;
+    height:auto;
+    padding:18px;
+    flex-direction:column;
+  }
+
+  .dash-search{
+    width:100%;
+    max-width:none;
+  }
+
+  .dash-body{
+    grid-template-columns:1fr;
+  }
+
+  .dash-sidebar{
+    display:none;
+  }
+
+  .dash-stats,
+  .dash-pipeline{
+    grid-template-columns:repeat(2,1fr);
+  }
 }
 
 /* BLOG */
@@ -2007,6 +2643,8 @@ a{
     <a href="#">Use Case</a>
     <a href="#">Pricing</a>
     <a href="#">Resources</a>
+    <a href="#">Blogs</a>
+    <a href="#">Support</a>
     <a href="https://app.easehire.org/">Let's Start</a>
     <a href="https://app.easehire.org/">Login</a>
   </div>
@@ -2023,7 +2661,10 @@ a{
       <span>EaseHire!</span>
     </h1>
     <p>
-EaseHire is a cutting-edge recruitment software that simplifies and streamlines the hiring process for businesses of all sizes.    </p>
+      EaseHire is a cutting-edge recruitment software that simplifies and streamlines the hiring process for businesses of all sizes.
+
+
+    </p>
   </div>
 
   <div class="hero-video-wrap">
@@ -2031,13 +2672,13 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
   </div>
 
   <div class="float-card card-1">
-    <h4>AI Matching</h4>
-    <strong>92%</strong>
+    <h4>Subscribe Now</h4>
+    <strong>Start</strong>
   </div>
 
   <div class="float-card card-2">
-    <h4>Interview Scheduled</h4>
-    <strong>Today</strong>
+    <h4>Book a Demo</h4>
+    <strong>Demo</strong>
   </div>
 
   <div class="scroll">Scroll to explore</div>
@@ -2051,6 +2692,7 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
       <span></span>
       <span class="hero-spark left-spark"></span>
         <span class="hero-spark right-spark"></span>
+      <div class="eyebrow">Hiring Software For Smart Businesses</div>
       <h2 class="curved-heading">
   <svg viewBox="0 0 1500 280" preserveAspectRatio="xMidYMid meet">
     
@@ -2065,64 +2707,86 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
         href="#curvePath"
         startOffset="50%"
       >
-        Hire Appropriate Candidates Now
+        Hire Like Never Before
       </textPath>
     </text>
 
   </svg>
 </h2>
       <p>
+        Your Business Deserve The Best Talent
+
       </p>
 
       <div class="circle-actions">
-        <a href="https://app.easehire.org/">Get Started</a>
-        <a href="#demo" class="outline">Book a Demo</a>
+        <a href="https://app.easehire.org/">Book a Demo</a>
+        <a href="#demo" class="outline">Free Trial</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="trusted-flow">
-  <div class="trusted-copy">
-    <div class="trusted-eyebrow">
-      <span>✓</span>
-      TRUSTED BY INNOVATIVE TEAMS
-    </div>
-
-    <h2>
-      Trusted<br>
-      By Teams<br>
-      <strong>Worldwide</strong>
-    </h2>
-
-    <div class="trusted-line"></div>
-
-    <p>
-      Join thousands of forward-thinking companies that trust EaseHire
-      to simplify hiring and build winning teams.
-    </p>
+<section class="hire-steps">
+  <div class="hire-steps-head">
+    
+    <h2>Steps to make your hiring easy <strong>through EaseHire</strong></h2>
   </div>
 
-  <div class="logo-stream">
-    <div class="stream-line line-top"></div>
-    <div class="stream-line line-bottom"></div>
+  <div class="hire-step-grid">
+    <div class="hire-step-item">
+      <article class="hire-step-card">
+        <div class="hire-step-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20M12 2c3 3 4.5 6.5 4.5 10S15 19 12 22M12 2C9 5 7.5 8.5 7.5 12S9 19 12 22"></path>
+          </svg>
+        </div>
+        <div class="hire-step-visual">
+          <img src="assets/step-sourcing.webp" alt="Jobs sourcing dashboard">
+        </div>
+      </article>
+      <div class="hire-step-copy">
+        <h3>Sourcing & Career Site</h3>
+        <p>From top-notch portals without any subscriptions</p>
+      </div>
+    </div>
 
-    <div class="logo-track">
-      <span>Airbnb</span>
-      <span>Microsoft</span>
-      <span>Slack</span>
-      <span>Google Jobs</span>
-      <span>Indeed</span>
-      <span>CareerJet</span>
-      <span>LinkedIn</span>
+    <div class="hire-step-item">
+      <article class="hire-step-card blue">
+        <div class="hire-step-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9.5" cy="7" r="4"></circle>
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+        </div>
+        <div class="hire-step-visual">
+          <img src="assets/step-monitor.webp" alt="Candidate pipeline dashboard">
+        </div>
+      </article>
+      <div class="hire-step-copy">
+        <h3>Monitor & Connect</h3>
+        <p>Create pipelines as per your hiring process</p>
+      </div>
+    </div>
 
-      <span>Airbnb</span>
-      <span>Microsoft</span>
-      <span>Slack</span>
-      <span>Google Jobs</span>
-      <span>Indeed</span>
-      <span>CareerJet</span>
-      <span>LinkedIn</span>
+    <div class="hire-step-item">
+      <article class="hire-step-card purple">
+        <div class="hire-step-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="8"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M12 2v4M22 12h-4"></path>
+          </svg>
+        </div>
+        <div class="hire-step-visual">
+          <img src="assets/step-streamline.webp" alt="Candidate application dashboard">
+        </div>
+      </article>
+      <div class="hire-step-copy">
+        <h3>Streamline & Hire</h3>
+        <p>Segregate the candidates based on their talent and company needs</p>
+      </div>
     </div>
   </div>
 </section>
@@ -2135,19 +2799,19 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
 
       <div class="why-step active" data-step="0">
         <div class="why-icon">⌘</div>
-        <h3>Streamlined Hiring Process</h3>
-        <p>EaseHire simplifies and automates the entire hiring process, saving valuable time and effort.</p>
+        <h3>Multi-Site Job Advertising:</h3>
+        <p>EaseHire allows you to advertise job openings across various job portals, platforms, social media, and your company website, maximizing your reach to attract top talent.</p>
         <ul>
-          <li>Automate repetitive hiring tasks</li>
-          <li>Centralize candidate applications</li>
-          <li>Reduce time-to-hire significantly</li>
+          <li>Advertise across multiple platforms</li>
+          <li>Maximize reach to top talent</li>
+          <li>Increase visibility of job openings</li>
         </ul>
         <a href="#">Learn More →</a>
       </div>
 
       <div class="why-step" data-step="1">
         <div class="why-icon">$</div>
-        <h3>Cost Efficiency</h3>
+        <h3>Cost Efficiency:</h3>
         <p>It offers a cost-effective solution compared to competitors, making it ideal for small businesses, startups, and SMEs.</p>
         <ul>
           <li>Cost-effective for startups and SMEs</li>
@@ -2159,12 +2823,74 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
 
       <div class="why-step" data-step="2">
         <div class="why-icon">◎</div>
-        <h3>Multi-Site Job Advertising</h3>
-        <p>EaseHire allows you to advertise job openings across various job portals, platforms, social media, and your company website.</p>
+        <h3>Centralized Applicant Management:</h3>
+        <p>All applicants from different sources are consolidated onto the EaseHire platform, providing a unified view and easy access to candidate profiles.</p>
         <ul>
-          <li>Advertise across job portals</li>
-          <li>Share on social platforms</li>
-          <li>Maximize reach</li>
+          <li>Unified view of candidates</li>
+          <li>Easy access to candidate profiles</li>
+          <li>Manage applicants from different sources</li>
+        </ul>
+        <a href="#">Learn More →</a>
+      </div>
+
+      
+
+      <div class="why-step" data-step="4">
+        <div class="why-icon">P</div>
+        <h3>Customizable Recruitment Pipelines</h3>
+        <p>Tailor the recruitment workflow according to your business's unique needs and define your own recruitment pipelines within EaseHire.</p>
+        <ul>
+          <li>Customize recruitment workflow</li>
+          <li>Define your own pipelines</li>
+          <li>Match your business needs</li>
+        </ul>
+        <a href="#">Learn More →</a>
+      </div>
+
+      <div class="why-step" data-step="5">
+        <div class="why-icon">U</div>
+        <h3>User-friendly Interface</h3>
+        <p>With a clean and intuitive interface, EaseHire ensures easy navigation and quick adoption for users, minimizing training time.</p>
+        <ul>
+          <li>Clean and intuitive interface</li>
+          <li>Easy navigation</li>
+          <li>Quick adoption for users</li>
+        </ul>
+        <a href="#">Learn More →</a>
+      </div>
+
+      <div class="why-step" data-step="6">
+        <div class="why-icon">B</div>
+        <h3>Bulk and Individual Candidate Selection</h3>
+        <p>Whether you need to select candidates in bulk or on an individual basis, EaseHire offers flexible options to suit your hiring preferences.</p>
+        <ul>
+          <li>Select candidates in bulk</li>
+          <li>Select candidates individually</li>
+          <li>Flexible options for hiring preferences</li>
+        </ul>
+        <a href="#">Learn More →</a>
+      </div>
+
+      <div class="why-step" data-step="7">
+        <div class="why-icon">T</div>
+        <h3>Template Creation</h3>
+        <p>Create your own templates for job descriptions, emails, and other recruitment materials, ensuring consistency and saving time in repetitive tasks.</p>
+        <ul>
+          <li>Create job description templates</li>
+          <li>Create email templates</li>
+          <li>Save time in repetitive tasks</li>
+        </ul>
+        <a href="#">Learn More →</a>
+      </div>
+
+      <div class="why-step" data-step="8">
+        <div class="why-icon">A</div>
+        <h3>Powerful Applicant Tracking System (ATS)</h3>
+        <p>Benefit from a robust ATS that recognizes candidates based on various factors, including the platform they applied from, position history, status, and category.</p>
+        <ul>
+          <li>Recognize candidates by source platform</li>
+          <li>Track position history and status</li>
+          
         </ul>
         <a href="#">Learn More →</a>
       </div>
@@ -2240,33 +2966,403 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
         <button>Publish Job ↗</button>
       </div>
 
+      <div class="why-visual">
+        <div class="floating-badge">Unified View</div>
+        <h4>Applicant Management</h4>
+
+        <div class="pipeline-mini">
+          <span>LinkedIn <b>84</b></span>
+          <span>Indeed <b>73</b></span>
+          <span>Career Site <b>52</b></span>
+          <span>Referral <b>31</b></span>
+          <span>Social <b>19</b></span>
+        </div>
+
+        <div class="pipeline-bottom">
+          <div class="mini-stat">
+            <strong>259</strong>
+            <span>Total Applicants</span>
+          </div>
+
+          <div class="mini-stat">
+            <strong>1</strong>
+            <span>Unified Profile View</span>
+          </div>
+
+          <div class="pipeline-graph"></div>
+        </div>
+      </div>
+
+      <div class="why-visual">
+        <div class="floating-badge">Custom Flow</div>
+        <h4>Recruitment Pipelines</h4>
+
+        <div class="pipeline-mini">
+          <span>Applied <b>320</b></span>
+          <span>Shortlist <b>64</b></span>
+          <span>First Response <b>28</b></span>
+          <span>Interview <b>12</b></span>
+          <span>Offer <b>05</b></span>
+        </div>
+
+        <div class="platform-tags">
+          <span>Custom stages</span>
+          <span>Role based flow</span>
+          <span>Pipeline visibility</span>
+        </div>
+
+        <button>Customize Pipeline ↗</button>
+      </div>
+
+      <div class="why-visual">
+        <div class="floating-badge">Easy to Use</div>
+        <h4>User-friendly Interface</h4>
+
+        <div class="platform-tags">
+          <span>Dashboard</span>
+          <span>Jobs</span>
+          <span>Candidates</span>
+          <span>Pipeline</span>
+          <span>Calendar</span>
+          <span>Reports</span>
+        </div>
+
+        <div class="pipeline-bottom">
+          <div class="mini-stat">
+            <strong>Fast</strong>
+            <span>Quick adoption</span>
+          </div>
+
+          <div class="mini-stat">
+            <strong>Clean</strong>
+            <span>Easy navigation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-visual">
+        <div class="floating-badge">Flexible Selection</div>
+        <h4>Bulk Candidate Selection</h4>
+
+        <div class="pipeline-mini">
+          <span>Selected <b>48</b></span>
+          <span>Reviewed <b>36</b></span>
+          <span>Moved <b>22</b></span>
+          <span>Rated <b>18</b></span>
+          <span>Saved <b>12</b></span>
+        </div>
+
+        <div class="platform-tags">
+          <span>Select in bulk</span>
+          <span>Review individually</span>
+          <span>Move candidates faster</span>
+        </div>
+
+        <button>Update Candidates ↗</button>
+      </div>
+
+      <div class="why-visual">
+        <div class="floating-badge">Reusable Templates</div>
+        <h4>Template Creation</h4>
+
+        <div class="platform-tags">
+          <span>Job descriptions</span>
+          <span>Email templates</span>
+          <span>Interview notes</span>
+          <span>Recruitment messages</span>
+        </div>
+
+        <div class="pipeline-bottom">
+          <div class="mini-stat">
+            <strong>4x</strong>
+            <span>Faster repetitive tasks</span>
+          </div>
+
+          <div class="mini-stat">
+            <strong>100%</strong>
+            <span>Consistent messaging</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-visual">
+        <div class="floating-badge">Powerful ATS</div>
+        <h4>Applicant Tracking System</h4>
+
+        <div class="pipeline-mini">
+          <span>Source <b>Auto</b></span>
+          <span>History <b>Tracked</b></span>
+          <span>Status <b>Live</b></span>
+          <span>Category <b>Smart</b></span>
+          <span>Profile <b>Ready</b></span>
+        </div>
+
+        <div class="pipeline-bottom">
+          <div class="mini-stat">
+            <strong>ATS</strong>
+            <span>Recognize every candidate</span>
+          </div>
+
+          <div class="pipeline-graph"></div>
+        </div>
+      </div>
+
     </div>
 
   </div>
 </section>
 
+<section class="features-showcase" id="features">
+  <div class="features-head">
+    
+    <h2>Features</h2>
+    <p>
+      EaseHire provides a range of features that assist in managing HR processes,
+      ultimately simplifying your life. These robust features include:
+    </p>
+  </div>
+
+  <div class="features-map">
+    <div class="feature-side left">
+      <article class="feature-card">
+        <div class="feature-icon">B</div>
+        <div>
+          <h3>Employer Branding</h3>
+          <p>Build a strong employer brand that attracts top talent.</p>
+        </div>
+      </article>
+
+      <article class="feature-card blue">
+        <div class="feature-icon">N</div>
+        <div>
+          <h3>Receive Selective Notifications</h3>
+          <p>Get notified about the right candidates and important activities.</p>
+        </div>
+      </article>
+
+      <article class="feature-card purple">
+        <div class="feature-icon">A</div>
+        <div>
+          <h3>Job Analytics</h3>
+          <p>Track performance, analyze data and make smarter hiring decisions.</p>
+        </div>
+      </article>
+
+      <article class="feature-card orange">
+        <div class="feature-icon">R</div>
+        <div>
+          <h3>Rate Candidates Based Upon Experience</h3>
+          <p>Rate and compare candidates based on skills, experience and performance.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="feature-center">
+      <div class="feature-dashboard">
+        <div class="dash-top">
+          <div class="dash-brand"><span>E</span> EaseHire</div>
+          <div class="dash-search">Search candidates, jobs...</div>
+          <div class="dash-user">Olivia Smith</div>
+        </div>
+
+        <div class="dash-body">
+          <div class="dash-sidebar">
+            <span>Dashboard</span>
+            <span>Jobs</span>
+            <span>Candidates</span>
+            <span>Pipeline</span>
+            <span>Calendar</span>
+            <span>Reports</span>
+            <span>Automation</span>
+            <span>Settings</span>
+          </div>
+
+          <div class="dash-main">
+            <h4>Hiring Overview</h4>
+
+            <div class="dash-stats">
+              <div class="dash-stat"><strong>124</strong><span>Candidates</span></div>
+              <div class="dash-stat"><strong>32</strong><span>Interviews</span></div>
+              <div class="dash-stat"><strong>12</strong><span>Offers</span></div>
+              <div class="dash-stat"><strong>7</strong><span>Hired</span></div>
+            </div>
+
+            <h4>Candidate Pipeline</h4>
+
+            <div class="dash-pipeline">
+              <div class="dash-col">
+                <b>New</b>
+                <span class="candidate">Alex Johnson</span>
+                <span class="candidate">Priya Sharma</span>
+                <span class="candidate">James Carter</span>
+              </div>
+              <div class="dash-col">
+                <b>Screening</b>
+                <span class="candidate">Sophia Lee</span>
+                <span class="candidate">Daniel Kim</span>
+                <span class="candidate">Mia Brown</span>
+              </div>
+              <div class="dash-col">
+                <b>Interview</b>
+                <span class="candidate">Liam Wilson</span>
+                <span class="candidate">Ava Martinez</span>
+                <span class="candidate">Noah Taylor</span>
+              </div>
+              <div class="dash-col">
+                <b>Offered</b>
+                <span class="candidate">Ethan White</span>
+                <span class="candidate">Isabella Moore</span>
+                <span class="candidate">Charlotte Davis</span>
+              </div>
+              <div class="dash-col">
+                <b>Hired</b>
+                <span class="candidate">Benjamin Clark</span>
+                <span class="candidate">Olivia Martin</span>
+                <span class="candidate">William Hall</span>
+              </div>
+            </div>
+
+            <div class="dash-chart"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature-side right">
+      <article class="feature-card purple">
+        <div class="feature-icon">AI</div>
+        <div>
+          <h3>AI Hiring Tools</h3>
+          <p>Use AI to screen, rank and shortlist the best candidates.</p>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-icon">S</div>
+        <div>
+          <h3>Strong Applicant Tracking System</h3>
+          <p>Powerful ATS to manage candidates and hiring pipelines easily.</p>
+        </div>
+      </article>
+
+      <article class="feature-card blue">
+        <div class="feature-icon">M</div>
+        <div>
+          <h3>Multi-Site Job Posting</h3>
+          <p>Post jobs to multiple job boards and reach more qualified candidates.</p>
+        </div>
+      </article>
+
+      <article class="feature-card pink">
+        <div class="feature-icon">I</div>
+        <div>
+          <h3>Interview Scheduling Software</h3>
+          <p>Schedule interviews, avoid conflicts and improve candidate experience.</p>
+        </div>
+      </article>
+
+      <article class="feature-card teal">
+        <div class="feature-icon">R</div>
+        <div>
+          <h3>Recruiting Software, Anywhere</h3>
+          <p>Access your hiring platform from anywhere, anytime.</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="feature-bottom">
+      <article class="feature-card blue">
+        <div class="feature-icon">NB</div>
+        <div>
+          <h3>No Buzzwords Needed</h3>
+          <p>Simple, transparent and effective hiring solutions that just work.</p>
+        </div>
+      </article>
+
+      <article class="feature-card">
+        <div class="feature-icon">H</div>
+        <div>
+          <h3>Evaluate And Hire New Staff</h3>
+          <p>Evaluate candidates thoroughly and hire the right people.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="blog blog-modern">
   <div class="blog-head">
-    <span>✦ OUR BLOGS</span>
-    <h2>Latest Insights &<br><strong>Hiring</strong> Trends</h2>
-    <p>
+    <span>Get Started Now!</span>
+    <h2>Hire Appropriate Candidates&nbsp;<strong>NOW!</strong></h2>
+  </div>
+
+  <div class="circle-actions">
+    <a href="#demo">Book a Demo</a>
+    <a href="https://app.easehire.org/" class="outline">Free Trial</a>
+  </div>
+</section>
+
+<section class="trusted-flow">
+  <div class="trusted-copy">
+    <div class="trusted-eyebrow">
+      <span>✓</span>
+      INTEGRATIONS
+    </div>
+
+    <h2>
+      Integrations<br>
+      as per<br>
+      <strong>business need</strong>
+    </h2>
+  </div>
+
+  <div class="logo-stream">
+    <div class="stream-line line-top"></div>
+    <div class="stream-line line-bottom"></div>
+
+    <div class="logo-track">
+      <span>LinkedIn</span>
+      <span>Google Jobs</span>
+      <span>Indeed</span>
+      <span>Career Jet</span>
+      <span>Job Posting</span>
+      <span>Recruitment</span>
+      <span>Hiring</span>
+
+      <span>LinkedIn</span>
+      <span>Google Jobs</span>
+      <span>Indeed</span>
+      <span>Career Jet</span>
+      <span>Job Posting</span>
+      <span>Recruitment</span>
+      <span>Hiring</span>
+    </div>
+  </div>
+</section>
+
+<section class="blog blog-modern">
+  <div class="blog-head">
+    
+    <h2>Blogs</h2>
+    <p hidden>
       Stay updated with the latest recruitment strategies,
       HR tips, and industry trends.
     </p>
   </div>
 
-  <div class="blog-modern-grid">
+  <div class="blog-modern-grid" hidden>
     <article class="modern-blog-card">
       <div class="blog-img">
-        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="Recruitment automation dashboard">
-        <span>Recruitment</span>
+        <img src="/assets/b.webp" alt="Recruitment automation dashboard">
+        
       </div>
       <div class="blog-body">
-        <small>▣ May 28, 2025 &nbsp; • &nbsp; 5 min read</small>
-        <h3>How Automation is Transforming the Hiring Process</h3>
+        <small>▣ Dec 12, 2023 &nbsp; • &nbsp; 5 min read</small>
+        <h3>Maximizing Reach: The Art of Multi-Site Job Advertising with EaseHire</h3>
         <p>
-          Discover how automation reduces manual work, improves efficiency,
-          and helps HR teams focus on what truly matters.
+          In the fast-paced world of recruitment, finding the right talent is not just about posting jobs; it's about reaching the right candidates efficiently.
+
+
         </p>
         <a href="#">Read More →</a>
       </div>
@@ -2274,15 +3370,16 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
 
     <article class="modern-blog-card">
       <div class="blog-img">
-        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80" alt="Employer branding team discussion">
-        <span>HR Strategy</span>
+        <img src="/assets/b1.webp" alt="Employer branding team discussion">
+        
       </div>
       <div class="blog-body">
-        <small>▣ May 24, 2025 &nbsp; • &nbsp; 6 min read</small>
-        <h3>Building a Strong Employer Brand in 2025</h3>
+        <small>▣ Dec 29, 2023 &nbsp; • &nbsp; 6 min read</small>
+        <h3>Writing Job Postings That Stand Out: A Guide Using EaseHire's Templates</h3>
         <p>
-          Learn proven strategies to attract top talent by building an
-          authentic and people-first employer brand.
+          The journey to securing the best talent begins with a compelling job posting.
+
+
         </p>
         <a href="#">Read More →</a>
       </div>
@@ -2290,22 +3387,23 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
 
     <article class="modern-blog-card">
       <div class="blog-img">
-        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Job listings on mobile phone">
-        <span>Industry Trends</span>
+        <img src="/assets/b3.webp" alt="Job listings on mobile phone">
+        
       </div>
       <div class="blog-body">
-        <small>▣ May 20, 2025 &nbsp; • &nbsp; 4 min read</small>
-        <h3>Top Hiring Trends Every HR Should Know</h3>
+        <small>▣ Dec 27, 2023 &nbsp; • &nbsp; 4 min read</small>
+        <h3>Strategic Bulk and Individual Candidate Selection: EaseHire's Flexibility in Action</h3>
         <p>
-          Explore the top hiring trends shaping the future of work and how
-          your organization can stay ahead.
+          In the relentless pursuit of building high-performing teams, selecting the right candidates is not just a task – it's a strategic imperative.
+
+
         </p>
         <a href="#">Read More →</a>
       </div>
     </article>
   </div>
 
-  <div class="blog-cta">
+  <div class="blog-cta" hidden>
     <a href="#">View All Blogs <span>→</span></a>
   </div>
 </section>
@@ -2332,6 +3430,8 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
       <a>Tech</a>
       <a>Small Business</a>
       <a>Healthcare</a>
+      <a>Marketing & Advertising</a>
+      <a>Software</a>
     </div>
 
     <div>
@@ -2341,6 +3441,13 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
       <a>Blog</a>
       <a>Privacy</a>
       <a>Terms</a>
+    </div>
+
+    <div>
+      <h4>Job Posting</h4>
+      <a>LinkedIn</a>
+      <a>Google Jobs</a>
+      <a>Indeed</a>
     </div>
 
     <div>
@@ -2364,7 +3471,7 @@ EaseHire is a cutting-edge recruitment software that simplifies and streamlines 
   </div>
 
   <div class="copy">
-    <span>Copyright © 2003-2025 GoHire & EaseHire are registered trademark. All rights reserved.</span>
+    <span>Copyright © 2003-2026 GoHire & EaseHire are registered trademark. All rights reserved.</span>
     <div class="site-credit">
   
   <a
